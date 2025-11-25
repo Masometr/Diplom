@@ -1,0 +1,50 @@
+{
+  "admin": {
+    "salt": "67789753df9acc8c89de410869094449",
+    "pwd_hash": "b79c8e92777e655c9e9273b74de8779364d4a0ba3cc5e1442c212364bc138bbe",
+    "role": "admin",
+    "failed_attempts": 0,
+    "last_login_ip": "192.168.0.104",
+    "created_at": "2025-11-23T07:11:34"
+  },
+  "321": {
+    "salt": "58418cefd60629c8ea102e65de299bad",
+    "pwd_hash": "9dd0e21d2f0b07dc0d2e5177d84d1bce250bd268f4775f9d37d2b19a8c040b78",
+    "role": "user",
+    "failed_attempts": 1,
+    "last_login_ip": null,
+    "created_at": "2025-11-23T07:20:04"
+  },
+  "333": {
+    "salt": "81961773b9481c11475ca52b9eceb3f8",
+    "pwd_hash": "e1120d09958f4167227f8eb56b3aeee7812f267a86dfa00443fd5e88281c7b8f",
+    "role": "user",
+    "failed_attempts": 0,
+    "last_login_ip": "1.2.3.4",
+    "created_at": "2025-11-23T07:24:17"
+  },
+  "7777": {
+    "salt": "bf4477ce8be13e580521d00f3de80b3c",
+    "pwd_hash": "9086e323f098e21c219d25af3db11f8ae78a5908efa216bd4927671f303d202a",
+    "role": "user",
+    "failed_attempts": 0,
+    "last_login_ip": null,
+    "created_at": "2025-11-23T07:29:00"
+  },
+  "Mionikl123": {
+    "salt": "31bfb4ba294488edbb16caff6a4cb2c5",
+    "pwd_hash": "01f3c784e6c573d8944f7bb3446c9570aa5970a89e045f76cc8606e4843b61ec",
+    "role": "user",
+    "failed_attempts": 0,
+    "last_login_ip": "192.168.0.104",
+    "created_at": "2025-11-23T07:39:27"
+  },
+  "Maxim123": {
+    "salt": "109f04fdb3cf60f40165f994dbce14b2",
+    "pwd_hash": "b1e44c8844565e9cc5e3709a441b3b8023558b9fd80110d202aa1bf52edc58db",
+    "role": "user",
+    "failed_attempts": 0,
+    "last_login_ip": "192.168.0.104",
+    "created_at": "2025-11-25T08:12:56"
+  }
+}

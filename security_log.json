@@ -1,0 +1,218 @@
+[
+  {
+    "time": "2025-11-23T07:11:34",
+    "event_type": "INIT",
+    "username": "admin",
+    "details": "Створено адміністративний обліковий запис за замовчуванням",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:20:04",
+    "event_type": "REGISTER",
+    "username": "321",
+    "details": "Реєстрація нового користувача",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:24:17",
+    "event_type": "REGISTER",
+    "username": "333",
+    "details": "Реєстрація нового користувача",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:24:28",
+    "event_type": "LOGIN_RISK",
+    "username": "333",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:24:28",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "333",
+    "details": "Успішний вхід з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:28:13",
+    "event_type": "LOGIN_RISK",
+    "username": "333",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:28:13",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "333",
+    "details": "Успішний вхід з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:29:00",
+    "event_type": "REGISTER",
+    "username": "7777",
+    "details": "Реєстрація нового користувача",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:39:12",
+    "event_type": "LOGIN_RISK",
+    "username": "321",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:39:12",
+    "event_type": "LOGIN_FAIL",
+    "username": "321",
+    "details": "Невдала спроба входу з IP 1.2.3.4, кількість поспіль: 1",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:39:27",
+    "event_type": "REGISTER",
+    "username": "Mionikl123",
+    "details": "Реєстрація нового користувача",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:39:36",
+    "event_type": "LOGIN_RISK",
+    "username": "Mionikl123",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:39:36",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "Mionikl123",
+    "details": "Успішний вхід з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:39:48",
+    "event_type": "LOGOUT",
+    "username": "Mionikl123",
+    "details": "Користувач вийшов із системи (IP 1.2.3.4)",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-23T07:39:56",
+    "event_type": "LOGIN_RISK",
+    "username": "admin",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T07:39:56",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "admin",
+    "details": "Успішний вхід з IP 1.2.3.4",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T08:07:55",
+    "event_type": "LOGIN_RISK",
+    "username": "Mionikl123",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T08:07:55",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "Mionikl123",
+    "details": "Успішний вхід з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T08:22:36",
+    "event_type": "LOGIN_RISK",
+    "username": "Mionikl123",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T08:22:36",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "Mionikl123",
+    "details": "Успішний вхід з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-23T08:22:54",
+    "event_type": "LOGOUT",
+    "username": "Mionikl123",
+    "details": "Користувач вийшов із системи (IP 192.168.0.104)",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-25T08:12:56",
+    "event_type": "REGISTER",
+    "username": "Maxim123",
+    "details": "Реєстрація нового користувача",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-25T08:13:00",
+    "event_type": "LOGIN_RISK",
+    "username": "Maxim123",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-25T08:13:00",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "Maxim123",
+    "details": "Успішний вхід з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-25T08:15:53",
+    "event_type": "LOGOUT",
+    "username": "Maxim123",
+    "details": "Користувач вийшов із системи (IP 192.168.0.104)",
+    "risk_score": null,
+    "risk_level": null
+  },
+  {
+    "time": "2025-11-25T08:16:21",
+    "event_type": "LOGIN_RISK",
+    "username": "admin",
+    "details": "Попередня оцінка ризику входу (до перевірки пароля) з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  },
+  {
+    "time": "2025-11-25T08:16:21",
+    "event_type": "LOGIN_SUCCESS",
+    "username": "admin",
+    "details": "Успішний вхід з IP 192.168.0.104",
+    "risk_score": 1.0,
+    "risk_level": "LOW"
+  }
+]
